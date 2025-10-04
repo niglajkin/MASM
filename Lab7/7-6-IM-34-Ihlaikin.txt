@@ -1,0 +1,8 @@
+@echo off
+
+ml /c /coff 7-6-IM-34-Ihlaikin.asm            
+ml /c /coff 7-6-IM-34-Ihlaikin-PUBLIC.asm     
+
+link /subsystem:windows "7-6-IM-34-Ihlaikin.obj" "7-6-IM-34-Ihlaikin-PUBLIC.obj"
+
+7-6-IM-34-Ihlaikin.exe
